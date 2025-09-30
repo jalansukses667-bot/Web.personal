@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Generator",
+  "description": "A modern, two-column web application to generate images from text prompts using the Gemini API. Users can provide a prompt, negative prompt, aspect ratio, and number of images to generate. An optional reference image can be uploaded for image-to-image style generation.",
+  "requestFramePermissions": []
+}
